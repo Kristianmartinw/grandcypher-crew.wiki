@@ -1,1 +1,1 @@
-This is db schema
+(https://raw.githubusercontent.com/Kristianmartinw/grandcypher-crew/main/Visualization/gbfbuilder-db.png)

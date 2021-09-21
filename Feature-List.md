@@ -1,8 +1,8 @@
-# MVP Feature 
-
 ## General User Features
 * Users can sign up, log in, and log out. 
 * Users can use a demo log in to try the site.
+
+# MVP Feature List
 
 ## Profiles
 * Users have profiles where they view all the parties they've made
@@ -18,6 +18,8 @@
 
 ## Ratings (CRUD)
 * Users can rate a party based on how their experience with that party went
+
+# Bonus Feature List
 
 ## Auto-build (Main point of app)
 * Users can press a button when building a party that uses the criteria set to build a party that most closely fits all criterias by weighing all possible options together and choosing the best results

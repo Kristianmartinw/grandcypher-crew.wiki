@@ -25,3 +25,7 @@
 * Users can press a button when building a party that uses the criteria set to build a party that most closely fits all criterias by weighing all possible options together and choosing the best results
 * Users will also be able to set a required character to be placed into a party and the algorithm will then build a party around that choice as well as the criterias set
 
+# Features?
+
+## Gran/Djeete
+* In the game there is a main character which the user selects a class/skills/etc for that is always in the first slot

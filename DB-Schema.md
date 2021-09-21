@@ -1,1 +1,1 @@
-(https://raw.githubusercontent.com/Kristianmartinw/grandcypher-crew/main/Visualization/gbfbuilder-db.png)
+![Schema Image](https://raw.githubusercontent.com/Kristianmartinw/grandcypher-crew/main/Visualization/gbfbuilder-db.png)
